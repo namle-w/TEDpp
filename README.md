@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2510.14299"><img alt="Paper" src="https://img.shields.io/badge/Paper-arXiv-red?style=for-the-badge"></a>
+  <a href="https://ieeexplore.ieee.org/document/11391882/"><img alt="IEEE" src="https://img.shields.io/badge/Paper-IEEE-00629B?style=for-the-badge"></a>
   <a href="assets/tedpp_poster.pdf"><img alt="Poster" src="https://img.shields.io/badge/Poster-PDF-blue?style=for-the-badge"></a>
   <a href="assets/tedpp_slides.pdf"><img alt="Slides" src="https://img.shields.io/badge/Slides-PDF-green?style=for-the-badge"></a>
 </p>
